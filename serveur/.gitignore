@@ -1,0 +1,26 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+/.venv/
+/venv/
+/env/
+
+# Django generated files and local data
+/media/
+/staticfiles/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+local_settings.py
+
+# Test and tool caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
