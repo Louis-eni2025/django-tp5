@@ -20,5 +20,9 @@ jobs:
         fetch-depth: 0
     - name: SonarQube Scan
       uses: SonarSource/sonarqube-scan-action@v8.5.1 # Ex: v8.3.0 or sha1, See the latest version at https://github.com/marketplace/actions/official-sonarqube-scan
+      with:
+        args: >
+          -Dsonar.projectKey=Louis-eni2025_django-tp5
+          -Dsonar.organization=louis-eni2025
       env:
         SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
